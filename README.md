@@ -283,4 +283,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/kaknateganesh24/LeetCode-/tree/master/0207-course-schedule) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/kaknateganesh24/LeetCode-/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
