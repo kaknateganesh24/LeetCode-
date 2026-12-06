@@ -1,10 +1,8 @@
 class Solution(object):
     def moveZeroes(self, nums):
-        k=0
-        for i in range (len(nums)):
-            if nums[i]!=0:
-                nums[k]=nums[i]
-                k+=1
-        for i in range(k,len(nums)):
-            nums[i]=0
-    
+       Write=0
+       for read in range (len(nums)):
+        if nums[read]!=0:
+            nums[Write],nums[read]=nums[read],nums[Write]
+            Write+=1
+
