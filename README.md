@@ -291,6 +291,7 @@
 |  |
 | ------- |
 | [0197-rising-temperature](https://github.com/kaknateganesh24/LeetCode-/tree/master/0197-rising-temperature) |
+| [0577-employee-bonus](https://github.com/kaknateganesh24/LeetCode-/tree/master/0577-employee-bonus) |
 | [1068-product-sales-analysis-i](https://github.com/kaknateganesh24/LeetCode-/tree/master/1068-product-sales-analysis-i) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/kaknateganesh24/LeetCode-/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1661-average-time-of-process-per-machine](https://github.com/kaknateganesh24/LeetCode-/tree/master/1661-average-time-of-process-per-machine) |
