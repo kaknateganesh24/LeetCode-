@@ -294,6 +294,7 @@
 |  |
 | ------- |
 | [0197-rising-temperature](https://github.com/kaknateganesh24/LeetCode-/tree/master/0197-rising-temperature) |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/kaknateganesh24/LeetCode-/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0577-employee-bonus](https://github.com/kaknateganesh24/LeetCode-/tree/master/0577-employee-bonus) |
 | [1068-product-sales-analysis-i](https://github.com/kaknateganesh24/LeetCode-/tree/master/1068-product-sales-analysis-i) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/kaknateganesh24/LeetCode-/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
