@@ -11,6 +11,7 @@
 | [0035-search-insert-position](https://github.com/kaknateganesh24/LeetCode-/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/kaknateganesh24/LeetCode-/tree/master/0039-combination-sum) |
 | [0066-plus-one](https://github.com/kaknateganesh24/LeetCode-/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/kaknateganesh24/LeetCode-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/kaknateganesh24/LeetCode-/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kaknateganesh24/LeetCode-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/kaknateganesh24/LeetCode-/tree/master/0130-surrounded-regions) |
@@ -80,6 +81,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/kaknateganesh24/LeetCode-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/kaknateganesh24/LeetCode-/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/kaknateganesh24/LeetCode-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kaknateganesh24/LeetCode-/tree/master/0242-valid-anagram) |
@@ -129,6 +131,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/kaknateganesh24/LeetCode-/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/kaknateganesh24/LeetCode-/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0075-sort-colors](https://github.com/kaknateganesh24/LeetCode-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/kaknateganesh24/LeetCode-/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/kaknateganesh24/LeetCode-/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/kaknateganesh24/LeetCode-/tree/master/0141-linked-list-cycle) |
@@ -305,4 +308,12 @@
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/kaknateganesh24/LeetCode-/tree/master/0383-ransom-note) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kaknateganesh24/LeetCode-/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kaknateganesh24/LeetCode-/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
