@@ -1,4 +1,4 @@
-# LeetCode-
+# LeetCode-solutions
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
