@@ -49,6 +49,7 @@
 | [0217-contains-duplicate](https://github.com/kaknateganesh24/LeetCode-/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/kaknateganesh24/LeetCode-/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/kaknateganesh24/LeetCode-/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/kaknateganesh24/LeetCode-/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/kaknateganesh24/LeetCode-/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/kaknateganesh24/LeetCode-/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/kaknateganesh24/LeetCode-/tree/master/0904-fruit-into-baskets) |
@@ -95,6 +96,7 @@
 | [0125-valid-palindrome](https://github.com/kaknateganesh24/LeetCode-/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/kaknateganesh24/LeetCode-/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/kaknateganesh24/LeetCode-/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/kaknateganesh24/LeetCode-/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/kaknateganesh24/LeetCode-/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/kaknateganesh24/LeetCode-/tree/master/0412-fizz-buzz) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kaknateganesh24/LeetCode-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
