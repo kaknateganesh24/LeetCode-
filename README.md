@@ -45,6 +45,7 @@
 | [0013-roman-to-integer](https://github.com/kaknateganesh24/LeetCode-/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/kaknateganesh24/LeetCode-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kaknateganesh24/LeetCode-/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/kaknateganesh24/LeetCode-/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/kaknateganesh24/LeetCode-/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/kaknateganesh24/LeetCode-/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/kaknateganesh24/LeetCode-/tree/master/0219-contains-duplicate-ii) |
@@ -128,6 +129,7 @@
 | [0002-add-two-numbers](https://github.com/kaknateganesh24/LeetCode-/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/kaknateganesh24/LeetCode-/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/kaknateganesh24/LeetCode-/tree/master/0066-plus-one) |
+| [0202-happy-number](https://github.com/kaknateganesh24/LeetCode-/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/kaknateganesh24/LeetCode-/tree/master/0412-fizz-buzz) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/kaknateganesh24/LeetCode-/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 ## Two Pointers
@@ -140,6 +142,7 @@
 | [0125-valid-palindrome](https://github.com/kaknateganesh24/LeetCode-/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/kaknateganesh24/LeetCode-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kaknateganesh24/LeetCode-/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/kaknateganesh24/LeetCode-/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/kaknateganesh24/LeetCode-/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/kaknateganesh24/LeetCode-/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/kaknateganesh24/LeetCode-/tree/master/0876-middle-of-the-linked-list) |
@@ -337,4 +340,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/kaknateganesh24/LeetCode-/tree/master/0075-sort-colors) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/kaknateganesh24/LeetCode-/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
