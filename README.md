@@ -10,6 +10,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kaknateganesh24/LeetCode-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/kaknateganesh24/LeetCode-/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/kaknateganesh24/LeetCode-/tree/master/0039-combination-sum) |
+| [0049-group-anagrams](https://github.com/kaknateganesh24/LeetCode-/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/kaknateganesh24/LeetCode-/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/kaknateganesh24/LeetCode-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/kaknateganesh24/LeetCode-/tree/master/0088-merge-sorted-array) |
@@ -43,6 +44,7 @@
 | [0001-two-sum](https://github.com/kaknateganesh24/LeetCode-/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kaknateganesh24/LeetCode-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/kaknateganesh24/LeetCode-/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/kaknateganesh24/LeetCode-/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/kaknateganesh24/LeetCode-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kaknateganesh24/LeetCode-/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/kaknateganesh24/LeetCode-/tree/master/0202-happy-number) |
@@ -84,6 +86,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/kaknateganesh24/LeetCode-/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/kaknateganesh24/LeetCode-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/kaknateganesh24/LeetCode-/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/kaknateganesh24/LeetCode-/tree/master/0217-contains-duplicate) |
@@ -94,6 +97,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/kaknateganesh24/LeetCode-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/kaknateganesh24/LeetCode-/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/kaknateganesh24/LeetCode-/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/kaknateganesh24/LeetCode-/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/kaknateganesh24/LeetCode-/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/kaknateganesh24/LeetCode-/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/kaknateganesh24/LeetCode-/tree/master/0242-valid-anagram) |
